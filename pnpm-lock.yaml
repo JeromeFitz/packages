@@ -343,8 +343,8 @@ importers:
   packages/notion:
     dependencies:
       '@notionhq/client':
-        specifier: 5.32.0
-        version: 5.32.0
+        specifier: 5.34.0
+        version: 5.34.0
       date-fns:
         specifier: 4.4.0
         version: 4.4.0
@@ -625,8 +625,8 @@ packages:
       '@emnapi/core': ^1.7.1
       '@emnapi/runtime': ^1.7.1
 
-  '@notionhq/client@5.32.0':
-    resolution: {integrity: sha512-LyZvKSiynL3Kh8d3iBaRkrvZc7hnYoMHSi53av4tKprLX89tCKdfvnvKsX4Vc+Lu2GyecBqMU0m7LEr6gLlMCA==}
+  '@notionhq/client@5.34.0':
+    resolution: {integrity: sha512-kNDZ6QAW13Lh0i44O5HKA4IqJR78zt/aQy/hf+8qlkPyeiHqVdEiLyxLbeyycCONZYH7swNxqDx8h7xwtToNaQ==}
     engines: {node: '>=22'}
 
   '@octokit/auth-token@6.0.0':
@@ -3557,7 +3557,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.3
     optional: true
 
-  '@notionhq/client@5.32.0': {}
+  '@notionhq/client@5.34.0': {}
 
   '@octokit/auth-token@6.0.0': {}
 
