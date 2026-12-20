@@ -411,8 +411,8 @@ importers:
   packages/semantic:
     dependencies:
       '@semantic-release/commit-analyzer':
-        specifier: 13.0.1
-        version: 13.0.1(patch_hash=12f29c0334ee55892c4c4d3dc4d9e1f0f18476656fb8c3c462a6203bc740493b)(semantic-release@26.0.3(supports-color@7.2.0))(supports-color@7.2.0)
+        specifier: 14.0.0
+        version: 14.0.0(@semantic-release/core@1.0.0(supports-color@7.2.0))(supports-color@7.2.0)
       '@semantic-release/git':
         specifier: 11.0.1
         version: 11.0.1(semantic-release@26.0.3(supports-color@7.2.0))(supports-color@7.2.0)
@@ -3896,20 +3896,6 @@ snapshots:
       lodash-es: 4.18.1
       micromatch: 4.0.8
       semantic-release: 25.0.3(supports-color@7.2.0)(typescript@5.9.3)
-    transitivePeerDependencies:
-      - supports-color
-
-  '@semantic-release/commit-analyzer@13.0.1(patch_hash=12f29c0334ee55892c4c4d3dc4d9e1f0f18476656fb8c3c462a6203bc740493b)(semantic-release@26.0.3(supports-color@7.2.0))(supports-color@7.2.0)':
-    dependencies:
-      conventional-changelog-angular: 8.3.1
-      conventional-changelog-writer: 8.4.0
-      conventional-commits-filter: 5.0.0
-      conventional-commits-parser: 6.4.0
-      debug: 4.4.3(supports-color@7.2.0)
-      import-from-esm: 2.0.0(supports-color@7.2.0)
-      lodash-es: 4.18.1
-      micromatch: 4.0.8
-      semantic-release: 26.0.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
 

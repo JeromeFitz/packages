@@ -57,7 +57,7 @@
     "test:watch": "NODE_NO_WARNINGS=1 vitest run --watch"
   },
   "dependencies": {
-    "@semantic-release/commit-analyzer": "13.0.1",
+    "@semantic-release/commit-analyzer": "14.0.0",
     "@semantic-release/git": "11.0.1",
     "semantic-release": "26.0.3",
     "semantic-release-commit-filter": "1.0.2",
