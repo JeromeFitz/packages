@@ -46,7 +46,7 @@
     "lint:ts": "tsc --noEmit --declaration"
   },
   "dependencies": {
-    "@typescript-eslint/utils": "8.76.0",
+    "@typescript-eslint/utils": "8.77.0",
     "eslint": "10.17.0",
     "eslint-plugin-playwright": "2.12.3",
     "eslint-plugin-testing-library": "7.16.3",
