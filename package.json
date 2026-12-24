@@ -38,13 +38,14 @@
     "validate": "pnpm turbo //#quality lint:ts && pnpm run lint:packages",
     "validate:full": "pnpm turbo //#quality lint:ts test:unit && pnpm run lint:packages"
   },
-  "dependencies": {
+  "devDependencies": {
     "@arethetypeswrong/core": "0.18.2",
     "@jeromefitz/conventional-gitmoji": "workspace:*",
     "@jeromefitz/oxlint-config": "workspace:*",
     "@jeromefitz/release-notes-generator": "workspace:*",
     "@jeromefitz/semantic": "workspace:*",
     "@jeromefitz/tsconfig": "workspace:*",
+    "@types/lodash-es": "4.17.12",
     "@types/node": "26.6.6",
     "@vitest/coverage-v8": "4.1.9",
     "ccommit": "workspace:*",
