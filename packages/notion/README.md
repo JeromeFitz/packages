@@ -26,7 +26,6 @@ This API extends `@notionhq/client` so you will extend this one instead.
 
 ```tsx
 import { Client } from "@jeromefitz/notion";
-
 import { notionConfig as config } from "~config/websites";
 
 const notion = new Client({ auth: process.env.NOTION_API_KEY, config });
